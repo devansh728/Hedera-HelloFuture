@@ -1,0 +1,6 @@
+*.env
+node_modules/
+/proof-of-workforce/.env
+/proof-of-workforce/node_modules/
+/proof-of-workforce/README-blockchain.md
+/proof-of-workforce/README-Further.md
