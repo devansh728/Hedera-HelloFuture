@@ -4,3 +4,7 @@ node_modules/
 /proof-of-workforce/node_modules/
 /proof-of-workforce/README-blockchain.md
 /proof-of-workforce/README-Further.md
+*.gitignore
+*.DS_Store
+*.vscode/
+proof-of-workforce_doc.md
